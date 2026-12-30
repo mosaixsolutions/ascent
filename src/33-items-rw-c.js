@@ -1,0 +1,591 @@
+/* ==========================================================================
+   READING AND WRITING — THIRD BATCH (48 items)
+
+   All four domains. Fresh subject matter throughout: no passage reuses a
+   topic already in the bank.
+
+   Explanations identify choices by quoting their wording, never by position —
+   choices are permuted at load time and positional references silently break.
+   ========================================================================== */
+
+ITEMS.push(
+
+/* ══ INFORMATION AND IDEAS ══════════════════════════════════════════════ */
+
+/* ── CID — central ideas and details ─────────────────────────────────── */
+
+{ id:'RW-INF-CID-010', sec:'RW', dom:'INF', skill:'CID', band:2, fmt:'MC',
+  concepts:['C-MAINIDEA'], trapAns:1,
+  passage:'Peregrine falcons had nearly vanished from eastern North America by 1960. They have since returned, and many now nest on bridges and skyscrapers rather than on cliffs. A city ledge offers the same high, sheer perch a cliff does, and the pigeons crowding urban centers supply more prey than most wild territories hold.',
+  stem:'Which choice best states the main idea of the text?',
+  choices:[
+    'Cities supply falcons with the height and the prey that cliff habitats once provided',
+    'Peregrine falcons had nearly disappeared from eastern North America by 1960',
+    'Pigeons crowd urban centers in greater numbers than most other city birds',
+    'Falcons nest on ledges rather than building nests in the branches of trees'], ans:0,
+  rule:'The main idea must be supported by every sentence, not by a single detail.',
+  why:'The passage reports the return and then explains what makes a city habitable: the same perch and more prey.',
+  trap:'The near-disappearance is the setup for the recovery rather than what the passage is asserting.' },
+
+{ id:'RW-INF-CID-011', sec:'RW', dom:'INF', skill:'CID', band:3, fmt:'MC',
+  concepts:['C-MAINIDEA'], trapAns:2,
+  passage:'An ice core is a column drilled from a glacier, and each annual layer traps a sample of the air that fell with that year\'s snow. Bubbles in ice eight hundred thousand years old still hold the atmosphere of the year they formed. Reading a core downward is therefore closer to opening a sealed archive than to inferring a past climate from its traces.',
+  stem:'Which choice best states the main idea of the text?',
+  choices:[
+    'Ice cores preserve actual samples of ancient air rather than indirect evidence of it',
+    'An ice core is a long column drilled downward from a glacier or an ice sheet',
+    'The oldest ice recovered so far formed roughly eight hundred thousand years ago',
+    'Past climates are usually reconstructed from traces left in the rock record'], ans:0,
+  rule:'When a text ends by naming what makes its subject distinctive, that is usually the main idea.',
+  why:'The closing sentence draws the contrast the whole passage builds toward: a sealed archive rather than an inference.',
+  trap:'The age of the oldest ice is a supporting figure, offered to show how far the archive reaches.' },
+
+{ id:'RW-INF-CID-012', sec:'RW', dom:'INF', skill:'CID', band:1, fmt:'MC',
+  concepts:['C-MAINIDEA'], trapAns:1,
+  passage:'Naked mole rats live underground in colonies of up to three hundred animals. A single female breeds while the rest of the colony digs tunnels, gathers roots, and cares for her young. This arrangement is ordinary among insects such as ants and termites, but among mammals it is known in only two species.',
+  stem:'According to the text, what is unusual about the naked mole rat\'s social arrangement?',
+  choices:[
+    'It resembles that of colonial insects and is nearly unique among mammals',
+    'It allows a single colony to grow to as many as three hundred animals',
+    'It requires colony members to dig and maintain extensive underground tunnels',
+    'It depends on a steady supply of roots gathered from the surrounding soil'], ans:0,
+  rule:'A detail question is answered by a specific clause in the text.',
+  why:'The final sentence states it directly: common in insects, known in only two mammals.',
+  trap:'Colony size is mentioned but the passage never calls it unusual.' },
+
+{ id:'RW-INF-CID-013', sec:'RW', dom:'INF', skill:'CID', band:2, fmt:'MC',
+  concepts:['C-MAINIDEA'], trapAns:1,
+  passage:'The Rosetta Stone carries the same decree in three scripts, one of them Greek, which European scholars could already read. That parallel gave the first reliable foothold in Egyptian hieroglyphs. The stone did not by itself deliver the language; it supplied a check against which competing guesses could finally be tested.',
+  stem:'Which choice best states the main idea of the text?',
+  choices:[
+    'The stone mattered because it let proposed readings of hieroglyphs be tested',
+    'The Rosetta Stone records a single decree written out in three separate scripts',
+    'Greek was a language that European scholars of the period could already read',
+    'Egyptian hieroglyphs were deciphered soon after the stone itself was found'], ans:0,
+  rule:'A main idea accounts for the whole passage, including any sentence that limits the claim.',
+  why:'The closing sentence denies that the stone delivered the language and names what it did supply: a test.',
+  trap:'The three scripts are the mechanism, not the point the passage makes about them.' },
+
+/* ── CET — command of evidence, textual ──────────────────────────────── */
+
+{ id:'RW-INF-CET-008', sec:'RW', dom:'INF', skill:'CET', band:3, fmt:'MC',
+  concepts:['C-EVIDENCE'], trapAns:1,
+  passage:'A slime mold placed in a maze with food at two exits withdraws from dead ends and leaves a single strand along the shortest route. A researcher argues that the organism is not planning a route but simply thinning its network wherever flow is weakest.',
+  stem:'Which finding, if true, would most directly support the researcher\'s argument?',
+  choices:[
+    'Strands carrying weak flow thin and vanish even when they lie on the shortest route',
+    'Slime molds reliably connect food sources placed at opposite ends of a maze',
+    'A single slime mold can spread across several square meters when food is plentiful',
+    'The strands that remain are thicker than the ones the organism has withdrawn'], ans:0,
+  rule:'Support must bear on the specific proposition in dispute, here the mechanism rather than the outcome.',
+  why:'If weak flow removes a strand even on the best route, the thinning is blind to route quality, which is what the researcher claims.',
+  trap:'Reliably connecting the food is the behavior being explained, not evidence for one explanation over another.' },
+
+{ id:'RW-INF-CET-009', sec:'RW', dom:'INF', skill:'CET', band:2, fmt:'MC',
+  concepts:['C-EVIDENCE'], trapAns:3,
+  passage:'Streams with beaver dams hold water later into the dry season than streams without them. A hydrologist proposes that the dams achieve this by forcing water outward into the surrounding soil rather than by simply holding it in ponds.',
+  stem:'Which finding, if true, would most directly support the hydrologist\'s proposal?',
+  choices:[
+    'Groundwater beside dammed reaches stays high after the ponds themselves have drained',
+    'Ponds behind beaver dams can cover several hectares along a single stream reach',
+    'Beavers build their dams from branches, mud, and stones gathered near the stream',
+    'Streams without beaver dams run dry earlier in the season than dammed streams'], ans:0,
+  rule:'To support one explanation over a rival, evidence must separate the two.',
+  why:'Water still present in the soil after the pond has emptied cannot be explained by pond storage, which is the rival account.',
+  trap:'That undammed streams dry earlier is the phenomenon being explained, and it fits either account equally.' },
+
+{ id:'RW-INF-CET-010', sec:'RW', dom:'INF', skill:'CET', band:3, fmt:'MC',
+  concepts:['C-EVIDENCE'], trapAns:1,
+  passage:'Insects preserved in amber retain visible cell structures tens of millions of years old, and early reports claimed that DNA had been recovered from such specimens. A team argues that those results reflected contamination from modern sources rather than genuinely ancient genetic material.',
+  stem:'Which finding, if true, would most directly support the team\'s argument?',
+  choices:[
+    'Sequences recovered from amber specimens matched organisms present in the laboratory',
+    'Cell structures inside amber-preserved insects remain visible under a microscope',
+    'Amber forms from tree resin that hardens gradually over very long periods',
+    'Amber deposits have been found on every continent with the exception of Antarctica'], ans:0,
+  rule:'Evidence for a contamination claim must trace the material to a modern source.',
+  why:'A match to organisms already in the laboratory is precisely what contamination would produce.',
+  trap:'Visible cell structures show preservation of form, which says nothing about whether the DNA read was ancient.' },
+
+/* ── CEQ — command of evidence, quantitative ─────────────────────────── */
+
+{ id:'RW-INF-CEQ-007', stimulus:true, sec:'RW', dom:'INF', skill:'CEQ', band:2, fmt:'MC',
+  concepts:['C-QUANTEVIDENCE'], trapAns:1,
+  passage:'A team tested four mesh designs for collecting drinking water from coastal fog. They concluded that finer mesh collects more water up to a point, beyond which further refinement adds almost nothing.',
+  stem:'Which choice most effectively uses data from the table to support the team\'s conclusion?',
+  choices:[
+    'Yield rose from 4.2 to 11.6 liters as mesh narrowed to 0.4 mm, then reached only 11.8 at 0.2 mm',
+    'The 0.2 mm mesh collected 11.8 liters per day, more than any other design tested',
+    'The 1.0 mm mesh collected only 4.2 liters per day, the least of the four designs tested',
+    'Four separate mesh designs were included in the comparison the team carried out'], ans:0,
+  viz:{ kind:'table', head:['mesh opening','liters per day'],
+        rows:[['1.0 mm','4.2'],['0.7 mm','7.9'],['0.4 mm','11.6'],['0.2 mm','11.8']],
+        caption:'Water collected from fog by mesh opening' },
+  rule:'A conclusion with two parts requires evidence addressing both parts.',
+  why:'The conclusion claims a rise and then a plateau, so the support must show both the climb and the flattening.',
+  trap:'Naming only the best-performing mesh shows the peak but not the plateau that is the point of the claim.' },
+
+{ id:'RW-INF-CEQ-008', stimulus:true, sec:'RW', dom:'INF', skill:'CEQ', band:3, fmt:'MC',
+  concepts:['C-QUANTEVIDENCE'], trapAns:1,
+  passage:'Researchers measured how much ring width varies from year to year in trees growing at four elevations on one mountain. They claim that growth at higher elevations is more tightly constrained by temperature, so rings there should vary more between years.',
+  stem:'Which choice most effectively uses data from the table to support the researchers\' claim?',
+  choices:[
+    'Variation rose steadily with elevation, from 0.11 at 400 meters to 0.52 at 2,100 meters',
+    'Trees growing at the highest site, 2,100 meters, showed a ring-width variation of 0.52',
+    'Trees growing at 400 meters showed the least variation of the four elevations',
+    'Ring width was measured at four separate elevations on the same mountain'], ans:0,
+  viz:{ kind:'table', head:['elevation','ring-width variation'],
+        rows:[['400 m','0.11'],['900 m','0.19'],['1,500 m','0.34'],['2,100 m','0.52']],
+        caption:'Year-to-year variation in ring width by elevation' },
+  rule:'A claim about a trend needs at least two points to establish its direction.',
+  why:'The claim is that variation increases with elevation, so support must show the change across the range.',
+  trap:'A single elevation cannot establish a trend, however accurately its figure is reported.' },
+
+/* ── INF — inferences ────────────────────────────────────────────────── */
+
+{ id:'RW-INF-INF-009', sec:'RW', dom:'INF', skill:'INF', band:2, fmt:'MC',
+  concepts:['C-INFERENCE'], trapAns:1,
+  passage:'A termite mound is riddled with channels that open at different heights on its outer surface. Wind striking the mound produces slightly different pressures at those openings, and air always moves from higher pressure toward lower. The colony therefore ______',
+  stem:'Which choice most logically completes the text?',
+  choices:[
+    'ventilates its nest without expending any energy of its own',
+    'must continually rebuild the channels to keep the air moving',
+    'depends on the heat of the sun rather than on wind pressure',
+    'seals the openings whenever the outside wind speed increases'], ans:0,
+  rule:'The completion must follow from the mechanism the passage has just described.',
+  why:'Wind supplies the pressure difference and the difference drives the air, so the colony gets ventilation for free.',
+  trap:'Rebuilding is never mentioned, and the mechanism described requires no maintenance at all.' },
+
+{ id:'RW-INF-INF-010', sec:'RW', dom:'INF', skill:'INF', band:3, fmt:'MC',
+  concepts:['C-INFERENCE'], trapAns:1,
+  passage:'Salmon return to spawn in the stream where they hatched, and experiments show that they identify it by smell. A young salmon\'s sense of that odor is fixed during a brief window before it migrates to sea. If a stream\'s chemistry changes substantially while a fish is away, then returning adults ______',
+  stem:'Which choice most logically completes the text?',
+  choices:[
+    'may fail to recognize the stream they are searching for',
+    'will imprint on the new chemistry during the return journey',
+    'are known to select a different stream deliberately instead',
+    'lose the ability to detect odors after entering salt water'], ans:0,
+  rule:'A conditional completion must follow from the condition the passage sets.',
+  why:'The odor memory is fixed before departure, so a stream that no longer smells the same cannot be matched against it.',
+  trap:'Re-imprinting on return contradicts the stated brief window, which closes before the fish leaves.' },
+
+{ id:'RW-INF-INF-011', sec:'RW', dom:'INF', skill:'INF', band:1, fmt:'MC',
+  concepts:['C-INFERENCE'], trapAns:3,
+  passage:'Sunlight never reaches the deep seafloor, yet dense communities of animals live around hydrothermal vents. Bacteria there build sugars using chemical energy from the vent fluid rather than light, and every animal in the community feeds, directly or indirectly, on those bacteria. The community therefore ______',
+  stem:'Which choice most logically completes the text?',
+  choices:[
+    'rests on chemical energy rather than on sunlight',
+    'must migrate toward the surface in order to feed',
+    'contains no animals that consume other animals',
+    'lives on organic matter drifting down from above'], ans:0,
+  rule:'A completion signalled by "therefore" must follow from the facts just given.',
+  why:'The base of the food chain is bacteria running on chemical energy, and everything else feeds on them.',
+  trap:'Drifting organic matter is the usual deep-sea food source, but the passage rules it out by naming the bacteria as the base.' },
+
+/* ══ CRAFT AND STRUCTURE ════════════════════════════════════════════════ */
+
+/* ── WIC — words in context ──────────────────────────────────────────── */
+
+{ id:'RW-CRF-WIC-014', sec:'RW', dom:'CRF', skill:'WIC', band:2, fmt:'MC',
+  concepts:['C-WORDCONTEXT'], trapAns:2,
+  passage:'Maize soaked in an alkaline solution releases niacin that the untreated grain keeps locked away. Communities that adopted maize without the soaking step suffered widespread deficiency disease; those that kept the step did not. The technique was not ______ — it was the difference between nourishment and illness.',
+  stem:'Which choice completes the text with the most logical and precise word or phrase?',
+  choices:['incidental','deliberate','laborious','universal'], ans:0,
+  rule:'A "not X — it was Y" construction requires X to be the opposite of Y.',
+  why:'The dash sets the blank against something decisive, so the blank must mean minor or beside the point.',
+  trap:'Choosing "laborious" may well be true of the soaking, but it does not oppose the decisiveness the sentence asserts.' },
+
+{ id:'RW-CRF-WIC-015', sec:'RW', dom:'CRF', skill:'WIC', band:3, fmt:'MC',
+  concepts:['C-WORDCONTEXT'], trapAns:3,
+  passage:'The body recovered from an Alpine glacier in 1991 was at first taken for a modern climbing casualty. Only once the equipment beside it was examined did the estimate shift by five thousand years. The initial reading had been ______, shaped by how recently such bodies are ordinarily found.',
+  stem:'Which choice completes the text with the most logical and precise word or phrase?',
+  choices:['understandable','reckless','unanimous','definitive'], ans:0,
+  rule:'A clause beginning "shaped by" explains the blank rather than merely following it.',
+  why:'The passage supplies a reason the first reading was reasonable, so the blank must credit it rather than condemn it.',
+  trap:'Choosing "definitive" contradicts the sentence before, in which the estimate shifted by five thousand years.' },
+
+{ id:'RW-CRF-WIC-016', sec:'RW', dom:'CRF', skill:'WIC', band:2, fmt:'MC',
+  concepts:['C-WORDCONTEXT'], trapAns:1,
+  passage:'A course of antibiotics kills the susceptible bacteria first, leaving behind those that happen already to resist the drug. Those survivors then multiply in a population no longer crowded by competitors. Resistance does not arise in response to the drug; it is merely ______ by it.',
+  stem:'Which choice completes the text with the most logical and precise word or phrase?',
+  choices:['selected','created','prevented','weakened'], ans:0,
+  rule:'A semicolon that denies one account requires the blank to name the alternative.',
+  why:'The resistant bacteria were already present, so the drug only picks them out of the mixture.',
+  trap:'Choosing "created" is exactly the account the clause before the semicolon denies.' },
+
+{ id:'RW-CRF-WIC-017', sec:'RW', dom:'CRF', skill:'WIC', band:1, fmt:'MC',
+  concepts:['C-WORDCONTEXT'], trapAns:1,
+  passage:'A single sponge the size of a fist can pass thousands of liters of seawater through its body in a day, straining out bacteria as it goes. On a crowded reef this filtering is ______ enough to change how clear the surrounding water is.',
+  stem:'Which choice completes the text with the most logical and precise word or phrase?',
+  choices:['substantial','marginal','occasional','decorative'], ans:0,
+  rule:'The blank must fit the scale the preceding sentence establishes.',
+  why:'Thousands of liters a day, multiplied across a reef, is an effect large enough to change the water.',
+  trap:'Choosing "marginal" contradicts the consequence the same sentence reports.' },
+
+{ id:'RW-CRF-WIC-018', sec:'RW', dom:'CRF', skill:'WIC', band:3, fmt:'MC',
+  concepts:['C-WORDCONTEXT'], trapAns:1,
+  passage:'Before railways, each town kept its own noon by the sun, and the difference between neighboring towns was too small to trouble anyone. Trains made those differences ______: a timetable written in one town\'s reckoning became unusable a hundred kilometers down the line.',
+  stem:'Which choice completes the text with the most logical and precise word or phrase?',
+  choices:['consequential','negligible','arbitrary','picturesque'], ans:0,
+  rule:'A colon means the clause that follows explains the blank.',
+  why:'The clause after the colon describes real breakage, so the blank must mean that the differences began to matter.',
+  trap:'Choosing "negligible" repeats the state before the railways rather than the change the sentence reports.' },
+
+{ id:'RW-CRF-WIC-019', sec:'RW', dom:'CRF', skill:'WIC', band:2, fmt:'MC',
+  concepts:['C-WORDCONTEXT'], trapAns:2,
+  passage:'Bog water is cold, acidic, and nearly free of oxygen, and the bacteria that break down tissue cannot work in it. Bodies laid in bogs two thousand years ago have emerged with skin and hair intact. The conditions that make a bog inhospitable to the living are exactly what make it ______ to the dead.',
+  stem:'Which choice completes the text with the most logical and precise word or phrase?',
+  choices:['hospitable','indifferent','hazardous','invisible'], ans:0,
+  rule:'A sentence built on a reversal requires the blank to oppose the word it is set against.',
+  why:'The sentence turns on "inhospitable to the living," so the blank must be its opposite for the dead.',
+  trap:'Choosing "hazardous" repeats the first half of the contrast instead of reversing it.' },
+
+/* ── TSP — text structure and purpose ────────────────────────────────── */
+
+{ id:'RW-CRF-TSP-011', sec:'RW', dom:'CRF', skill:'TSP', band:2, fmt:'MC',
+  concepts:['C-PURPOSE'], trapAns:2,
+  passage:'Vertical farms are often presented as an answer to the land cost of agriculture, and stacking crops indoors does cut the footprint per kilogram harvested. It also replaces free sunlight with purchased electricity. For staple grains the energy bill exceeds anything the saved land is worth.',
+  stem:'Which choice best states the main purpose of the text?',
+  choices:[
+    'To qualify a claim about vertical farming by naming a cost it leaves out',
+    'To describe the process by which crops are stacked inside indoor facilities',
+    'To argue that staple grains ought to be grown only in outdoor fields',
+    'To compare the land requirements of several different farming methods'], ans:0,
+  rule:'Purpose names what the text does, not what it mentions.',
+  why:'The passage concedes the land saving and then introduces the cost that offsets it, which is a qualification.',
+  trap:'The passage stops short of a recommendation about where grains ought to be grown.' },
+
+{ id:'RW-CRF-TSP-012', sec:'RW', dom:'CRF', skill:'TSP', band:3, fmt:'MC',
+  concepts:['C-STRUCTURE'], trapAns:3,
+  passage:'Sponge cities absorb storm water into parks, permeable pavement, and wetlands rather than rushing it into drains. Pilot districts flooded less than conventional neighborhoods during the same storms. Whether the approach scales to a whole metropolis, where the cheapest land is already built on, remains untested.',
+  stem:'Which choice best describes the overall structure of the text?',
+  choices:[
+    'An approach is described, evidence for it is given, and a limit on that evidence is noted',
+    'A problem is defined and two competing solutions to it are weighed against each other',
+    'A historical practice is described and the reasons for its decline are then traced',
+    'A claim is stated and then shown to rest on a misreading of the available evidence'], ans:0,
+  rule:'Structure is the sequence of moves the sentences make, independent of the topic.',
+  why:'The three sentences describe, support, and then bound the support, in that order.',
+  trap:'Nothing in the passage is shown to be a misreading; the evidence is accepted and only its reach is questioned.' },
+
+{ id:'RW-CRF-TSP-013', sec:'RW', dom:'CRF', skill:'TSP', band:3, fmt:'MC',
+  concepts:['C-PURPOSE'], trapAns:1,
+  passage:'Basalt reacts with carbon dioxide dissolved in rainwater and locks it into solid carbonate. Crushed basalt spread on farmland speeds that reaction by exposing far more surface to the air. Grinding rock to powder consumes energy, however, and the carbon saved must exceed the carbon spent before the practice helps at all.',
+  stem:'Which choice best states the main purpose of the final sentence of the text?',
+  choices:[
+    'To identify the condition the approach must meet before it produces any benefit',
+    'To explain the chemical reaction between basalt and dissolved carbon dioxide',
+    'To describe the machinery used to crush basalt down into a fine powder',
+    'To recommend spreading crushed basalt across as much farmland as possible'], ans:0,
+  rule:'A sentence\'s purpose is judged by what would be lost if it were removed.',
+  why:'The first two sentences make the case; the last one states the threshold that decides whether the case holds.',
+  trap:'The chemistry is given in the opening sentence, not in the one the question asks about.' },
+
+{ id:'RW-CRF-TSP-014', sec:'RW', dom:'CRF', skill:'TSP', band:1, fmt:'MC',
+  concepts:['C-PURPOSE'], trapAns:2,
+  passage:'Bicycles are often assumed to be a nineteenth-century novelty that faded once cars arrived. In the Netherlands they never faded. Postwar road planning there preserved and then extended separated bicycle lanes, and cycling stayed ordinary transport instead of becoming a hobby.',
+  stem:'Which choice best states the main purpose of the text?',
+  choices:[
+    'To correct an assumption by pointing to a place where it does not hold',
+    'To describe how separated bicycle lanes are designed and then constructed',
+    'To argue that other countries ought to copy Dutch transport planning',
+    'To trace the invention of the bicycle across the nineteenth century'], ans:0,
+  rule:'A passage that states a common belief and then supplies a counterexample is correcting it.',
+  why:'The opening reports the assumption and the rest of the passage supplies the case that defeats it.',
+  trap:'The passage never recommends that anyone copy the Dutch approach.' },
+
+/* ── CTC — cross-text connections ────────────────────────────────────── */
+
+{ id:'RW-CRF-CTC-010', sec:'RW', dom:'CRF', skill:'CTC', band:3, fmt:'MC',
+  concepts:['C-CROSSTEXT'], trapAns:1,
+  passage:'Text 1: Ravens cache food and will move a cache if another raven watched them hide it. The behavior suggests the bird grasps that the observer now knows where the food is. Text 2: Ravens also move caches after merely hearing another bird nearby, with no observer in sight. Responding to a cue of that kind requires no model of what a competitor knows.',
+  stem:'Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1?',
+  choices:[
+    'By granting that the behavior occurs but denying that it requires modelling another mind',
+    'By denying that ravens move their caches after being watched by another bird',
+    'By arguing that ravens cannot hear the sounds made by competitors feeding nearby',
+    'By claiming that ravens do not store food for later retrieval in the first place'], ans:0,
+  rule:'Paired authors usually share the observation and diverge on its explanation.',
+  why:'Text 2 accepts the cache-moving and argues only that a simpler trigger accounts for it.',
+  trap:'Text 2 never disputes that watched ravens move caches; it adds a second circumstance in which they do.' },
+
+{ id:'RW-CRF-CTC-011', sec:'RW', dom:'CRF', skill:'CTC', band:2, fmt:'MC',
+  concepts:['C-CROSSTEXT'], trapAns:1,
+  passage:'Text 1: Bats hunting the same insects emit calls that overlap in frequency, and a bat can jam a rival\'s call to make it miss. Competition, not coincidence, shapes the sound of a feeding swarm. Text 2: Jamming is real but rare, appearing in a small fraction of recorded encounters. Most overlapping calls simply reflect two animals converging on the same prey.',
+  stem:'Based on the texts, both authors would most likely agree that',
+  choices:[
+    'bats hunting near one another produce calls that overlap in frequency',
+    'jamming accounts for most of the overlapping calls that are recorded',
+    'bats cooperate with one another when hunting insects in a swarm',
+    'competition plays no part in shaping the echolocation calls of bats'], ans:0,
+  rule:'An agreement answer must be consistent with both texts, and is often narrower than either.',
+  why:'Both texts start from overlapping calls and disagree only about what explains most of them.',
+  trap:'That jamming explains most overlap is Text 1\'s emphasis and precisely what Text 2 denies.' },
+
+{ id:'RW-CRF-CTC-012', sec:'RW', dom:'CRF', skill:'CTC', band:3, fmt:'MC',
+  concepts:['C-CROSSTEXT'], trapAns:2,
+  passage:'Text 1: The Voynich manuscript shows the statistical regularities of a natural language, including word-length patterns a hoaxer would be unlikely to reproduce. Text 2: Those regularities can be produced by a simple mechanical method available at the time, using a grille moved across a table of syllables. Statistics alone cannot settle whether the text carries meaning.',
+  stem:'Based on the texts, the author of Text 2 would most likely argue that the reasoning in Text 1 is',
+  choices:[
+    'inconclusive, since a mechanical procedure could produce the same regularities',
+    'mistaken about which statistical regularities the manuscript actually displays',
+    'correct, since no known method could imitate the statistics of natural language',
+    'irrelevant, since the manuscript has already been deciphered in full'], ans:0,
+  rule:'Identify the precise point of contention rather than assuming wholesale disagreement.',
+  why:'Text 2 accepts the regularities and attacks only the inference from them to authorship by a language.',
+  trap:'Text 2 does not dispute what the statistics are; it disputes what they can prove.' },
+
+{ id:'RW-CRF-CTC-013', sec:'RW', dom:'CRF', skill:'CTC', band:2, fmt:'MC',
+  concepts:['C-CROSSTEXT'], trapAns:1,
+  passage:'Text 1: Elephants detect low-frequency vibration through their feet and coordinate movement with herds several kilometers away. Seismic signalling extends their social range well beyond what hearing allows. Text 2: Elephants do respond to ground vibration, but the distances claimed rest on a handful of observations in ideal terrain. Soft or broken ground damps the signal within a fraction of that range.',
+  stem:'Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 about range?',
+  choices:[
+    'By accepting seismic signalling while arguing that the stated distances are not typical',
+    'By denying that elephants can detect ground vibration through their feet at all',
+    'By arguing that elephants coordinate using hearing rather than using vibration',
+    'By claiming that elephant herds never travel more than a single kilometer apart'], ans:0,
+  rule:'A qualifying response accepts the mechanism and challenges its stated scope.',
+  why:'Text 2 opens by granting the vibration response and confines its objection to the distances.',
+  trap:'Text 2 states outright that elephants do respond to ground vibration.' },
+
+/* ══ STANDARD ENGLISH CONVENTIONS ═══════════════════════════════════════ */
+
+/* ── BND — boundaries ────────────────────────────────────────────────── */
+
+{ id:'RW-SEC-BND-015', sec:'RW', dom:'SEC', skill:'BND', band:2, fmt:'MC',
+  concepts:['C-INDEPENDENT','C-COMMASPLICE'],
+  boundary:{ left:'independent', right:'independent' }, trapAns:0,
+  passage:'Dendrochronology dates wood by matching its ring pattern against a master sequence assembled from overlapping samples. The method is precise to a single year. Radiocarbon dating covers a far longer ______ it cannot usually separate two dates a decade apart.',
+  stem:'Which choice completes the text so that it conforms to the conventions of Standard English?',
+  choices:['span, it','span; it','span it','span, and, it'], ans:1,
+  rule:'Two independent clauses cannot be joined by a comma alone.',
+  why:'Both halves are complete sentences, so the join requires a semicolon.',
+  trap:'A comma alone between two complete sentences is a comma splice, whatever the relationship between them.' },
+
+{ id:'RW-SEC-BND-016', sec:'RW', dom:'SEC', skill:'BND', band:3, fmt:'MC',
+  concepts:['C-COMMASPLICE','C-INDEPENDENT'],
+  boundary:{ left:'independent', right:'independent' }, trapAns:0,
+  passage:'Beaver dams raise the water table beside a stream and keep the surrounding soil damp late into summer. Removing a dam drops the level within ______ however, the vegetation that depends on it may take years to recover.',
+  stem:'Which choice completes the text so that it conforms to the conventions of Standard English?',
+  choices:['days, however,','days; however,','days however,','days: however,'], ans:1,
+  rule:'However is a conjunctive adverb and cannot join two independent clauses with only a comma.',
+  why:'Both sides are complete sentences, and however lacks the joining power of and or but, so a semicolon is required.',
+  trap:'Treating however as though it were a coordinating conjunction produces a comma splice.' },
+
+{ id:'RW-SEC-BND-017', sec:'RW', dom:'SEC', skill:'BND', band:2, fmt:'MC',
+  concepts:['C-COLON','C-INDEPENDENT'],
+  boundary:{ left:'independent', right:'fragment' }, trapAns:2,
+  passage:'A sponge feeds by pumping seawater through its body and straining out whatever it can use. Every part of the animal serves a single ______ moving as much water as possible.',
+  stem:'Which choice completes the text so that it conforms to the conventions of Standard English?',
+  choices:['requirement: moving','requirement, moving','requirement; moving','requirement moving'], ans:0,
+  rule:'A colon follows a complete sentence and introduces what specifies it.',
+  why:'"Every part of the animal serves a single requirement" stands alone, and what follows names the requirement.',
+  trap:'A semicolon needs a complete sentence on both sides, and the phrase after the blank cannot stand alone.' },
+
+{ id:'RW-SEC-BND-018', sec:'RW', dom:'SEC', skill:'BND', band:3, fmt:'MC',
+  concepts:['C-SUPPLEMENT'],
+  boundary:{ supplement:true }, trapAns:1,
+  passage:'Ice cores from Antarctica reach further back than any other continuous climate record. The deepest core ______ has yielded trapped air more than eight hundred thousand years old.',
+  stem:'Which choice completes the text so that it conforms to the conventions of Standard English?',
+  choices:['— drilled over five field seasons —','— drilled over five field seasons,',
+           ', drilled over five field seasons —',' drilled over five field seasons'], ans:0,
+  rule:'A supplement must open and close with the same mark.',
+  why:'The description lifts out cleanly, so it needs enclosing marks, and an opening dash must be answered by a closing dash.',
+  trap:'Opening with a dash and closing with a comma mixes the pair, which reads acceptably aloud and is still wrong.' },
+
+{ id:'RW-SEC-BND-019', sec:'RW', dom:'SEC', skill:'BND', band:1, fmt:'MC',
+  concepts:['C-INDEPENDENT','C-COMMASPLICE'],
+  boundary:{ left:'independent', right:'independent' }, trapAns:1,
+  passage:'Peregrine falcons dive at speeds no other bird reaches, folding their wings tight against the body. The dive itself is ______ the falcon must climb again before it can repeat the attack.',
+  stem:'Which choice completes the text so that it conforms to the conventions of Standard English?',
+  choices:['brief, and the','brief, the','brief the','brief; and the'], ans:0,
+  rule:'A comma plus a coordinating conjunction joins two independent clauses.',
+  why:'Both halves are complete sentences, so the comma needs and after it to license the join.',
+  trap:'The bare comma is a comma splice; the conjunction is what makes the comma legal.' },
+
+{ id:'RW-SEC-BND-020', sec:'RW', dom:'SEC', skill:'BND', band:2, fmt:'MC',
+  concepts:['C-SUPPLEMENT'],
+  boundary:{ supplement:true }, trapAns:2,
+  passage:'Nixtamalization ______ releases nutrients that untreated maize keeps locked away. Communities that adopted the grain without the process suffered widespread deficiency disease.',
+  stem:'Which choice completes the text so that it conforms to the conventions of Standard English?',
+  choices:[', the soaking of maize in an alkaline solution,',
+           ', the soaking of maize in an alkaline solution',
+           ' the soaking of maize in an alkaline solution,',
+           ' the soaking of maize in an alkaline solution'], ans:0,
+  rule:'Non-essential information must be enclosed by a matched pair of commas.',
+  why:'The definition can be removed and the sentence still works, so it needs a comma on both sides.',
+  trap:'Closing without an opening comma leaves half a pair, which is easy to miss when reading aloud.' },
+
+/* ── FSS — form, structure, and sense ────────────────────────────────── */
+
+{ id:'RW-SEC-FSS-014', sec:'RW', dom:'SEC', skill:'FSS', band:2, fmt:'MC',
+  concepts:['C-SVAGREE'], trapAns:1,
+  passage:'Ice cores are cut into sections at the drilling site and stored in freezers until they can be shipped. The record of past atmospheres held inside these ancient ______ unmatched by any other archive.',
+  stem:'Which choice completes the text so that it conforms to the conventions of Standard English?',
+  choices:['layers is','layers are','layers were','layers have been'], ans:0,
+  rule:'A verb agrees with the subject of its clause, not with a noun inside an intervening phrase.',
+  why:'The subject is "the record," which is singular. "Held inside these ancient layers" is a modifying phrase.',
+  trap:'The plural verb matches "layers," the noun placed immediately before the blank.' },
+
+{ id:'RW-SEC-FSS-015', sec:'RW', dom:'SEC', skill:'FSS', band:3, fmt:'MC',
+  concepts:['C-MODIFIER'], trapAns:1,
+  passage:'A hydrologist spent three summers measuring water tables beside dammed and undammed reaches of the same stream. Having compared the two sets of readings, ______',
+  stem:'Which choice completes the text so that it conforms to the conventions of Standard English?',
+  choices:[
+    'she concluded that the dams were raising groundwater levels.',
+    'the conclusion was that the dams were raising groundwater levels.',
+    'it became clear that the dams were raising groundwater levels.',
+    'groundwater levels were shown to be higher beside the dams.'], ans:0,
+  rule:'An introductory modifier attaches to the subject that immediately follows the comma.',
+  why:'The hydrologist did the comparing, so she must be the subject after the comma.',
+  trap:'Putting the conclusion after the comma says the conclusion compared the readings.' },
+
+{ id:'RW-SEC-FSS-016', sec:'RW', dom:'SEC', skill:'FSS', band:2, fmt:'MC',
+  concepts:['C-POSSESSIVE'], trapAns:1,
+  passage:'Two hydrologists worked the same stream through three summers, and each kept a separate field book with her own notation. The two ______ records were later combined into a single data set.',
+  stem:'Which choice completes the text so that it conforms to the conventions of Standard English?',
+  choices:['hydrologists\'','hydrologist\'s','hydrologists','hydrologists\'s'], ans:0,
+  rule:'For a plural noun already ending in s, possession takes an apostrophe after the s.',
+  why:'Two hydrologists own the records, so the possessive is plural.',
+  trap:'The singular possessive contradicts "the two" earlier in the same sentence.' },
+
+{ id:'RW-SEC-FSS-017', sec:'RW', dom:'SEC', skill:'FSS', band:3, fmt:'MC',
+  concepts:['C-TENSE'], trapAns:2,
+  passage:'Drilling on the upper glacier ran through two seasons before the survey team was able to reach the site. By the time they arrived in 2019, the crew ______ more than nine hundred meters of core.',
+  stem:'Which choice completes the text so that it conforms to the conventions of Standard English?',
+  choices:['had recovered','recovers','has recovered','will recover'], ans:0,
+  rule:'The past perfect marks an action completed before another past event.',
+  why:'The recovering finished before the arrival, and the arrival is itself in the past.',
+  trap:'The present perfect connects the action to now rather than to the earlier past moment the sentence fixes.' },
+
+{ id:'RW-SEC-FSS-018', sec:'RW', dom:'SEC', skill:'FSS', band:2, fmt:'MC',
+  concepts:['C-PARALLELISM'], trapAns:2,
+  passage:'The laboratory protocol is identical for every section of core that arrives. Technicians log the depth, photograph the surface under standard light, and ______ into labelled sleeves.',
+  stem:'Which choice completes the text so that it conforms to the conventions of Standard English?',
+  choices:['seal the section','seals the section','are sealing the section','sealing the section'], ans:0,
+  rule:'Items joined in a series must share the same grammatical form.',
+  why:'The first two items are simple present — log, photograph — so the third must match.',
+  trap:'Shifting to a progressive form breaks the series; read each item against "technicians" and the mismatch shows.' },
+
+{ id:'RW-SEC-FSS-019', sec:'RW', dom:'SEC', skill:'FSS', band:1, fmt:'MC',
+  concepts:['C-POSSESSIVE'], trapAns:1,
+  passage:'A master tree-ring sequence is built by overlapping samples of progressively older timber, each one matched to the chain already assembled. ______ reach extends further back every time another beam or post can be fitted to the existing record.',
+  stem:'Which choice completes the text so that it conforms to the conventions of Standard English?',
+  choices:['Its','It\'s','Its\'','Their'], ans:0,
+  rule:'Its is the possessive pronoun; it\'s is only ever a contraction of "it is" or "it has."',
+  why:'The sentence expresses ownership of the reach by the sequence, and possessive pronouns take no apostrophe.',
+  trap:'The apostrophe form fails the substitution test: "It is reach extends further back" is not a sentence.' },
+
+/* ══ EXPRESSION OF IDEAS ════════════════════════════════════════════════ */
+
+/* ── TRA — transitions ───────────────────────────────────────────────── */
+
+{ id:'RW-EXP-TRA-016', sec:'RW', dom:'EXP', skill:'TRA', band:2, fmt:'MC',
+  concepts:['C-RELATION'], trapAns:1,
+  passage:'Basalt weathers faster when it is ground fine, because the reaction happens at the surface and grinding multiplies the surface available. A tonne of powder exposes many times the area of a tonne of gravel. ______ crushed basalt locks away carbon dioxide far more quickly than the same rock left whole.',
+  stem:'Which choice completes the text with the most logical transition?',
+  choices:['As a result,','However,','In contrast,','Nevertheless,'], ans:0,
+  rule:'A result transition marks the second statement as a consequence of the first.',
+  why:'More surface is the cause and faster locking away is its direct effect.',
+  trap:'A contrast transition sets the two sentences against each other when the second follows from the first.' },
+
+{ id:'RW-EXP-TRA-017', sec:'RW', dom:'EXP', skill:'TRA', band:3, fmt:'MC',
+  concepts:['C-CONCESSION','C-RELATION'], trapAns:1,
+  passage:'Vertical farms need no arable land and can operate beside the cities they supply. Their electricity demand for lighting is enormous, and for staple grains it outweighs every saving. ______ leafy greens grown this way already compete on price, because they are light, perishable, and costly to ship.',
+  stem:'Which choice completes the text with the most logical transition?',
+  choices:['Even so,','Therefore,','For example,','Similarly,'], ans:0,
+  rule:'A concession transition grants the preceding difficulty and then maintains a claim anyway.',
+  why:'The passage acknowledges a decisive cost and then holds that one crop category succeeds regardless.',
+  trap:'A result transition would make the success follow from the cost, which reverses the relationship.' },
+
+{ id:'RW-EXP-TRA-018', sec:'RW', dom:'EXP', skill:'TRA', band:2, fmt:'MC',
+  concepts:['C-RELATION'], trapAns:1,
+  passage:'Some organisms solve problems without anything resembling a brain. A single-celled slime mold can find the shortest path through a maze by expanding everywhere at once and then withdrawing from the dead ends. ______ a slime mold placed on a map of the Tokyo region reproduced much of the existing rail layout.',
+  stem:'Which choice completes the text with the most logical transition?',
+  choices:['For instance,','However,','Instead,','Nonetheless,'], ans:0,
+  rule:'An example transition introduces a specific case of the claim just made.',
+  why:'The Tokyo result is one concrete instance of the general capability the previous sentence describes.',
+  trap:'A contrast transition signals opposition, but the example illustrates the claim rather than complicating it.' },
+
+{ id:'RW-EXP-TRA-019', sec:'RW', dom:'EXP', skill:'TRA', band:3, fmt:'MC',
+  concepts:['C-RELATION'], trapAns:1,
+  passage:'The crew first cut the recovered core into metre lengths and logged the depth of each. Every section was then photographed under standard light before anything was sampled. ______ small portions were melted for chemical analysis, a step that destroys the ice it uses.',
+  stem:'Which choice completes the text with the most logical transition?',
+  choices:['Only afterward,','Consequently,','By contrast,','Likewise,'], ans:0,
+  rule:'A sequence transition places an event at a point in an ordered series.',
+  why:'The passage narrates three stages in order, and the blank marks the last, which the earlier stages had to precede.',
+  trap:'A result transition would make the melting a consequence of the photography rather than the next planned step.' },
+
+{ id:'RW-EXP-TRA-020', sec:'RW', dom:'EXP', skill:'TRA', band:1, fmt:'MC',
+  concepts:['C-RELATION'], trapAns:1,
+  passage:'Most bats hunting in a swarm simply converge on the same insects, and their calls overlap by coincidence rather than by design. ______ a small number of recorded encounters show one bat deliberately jamming another\'s call to make it miss.',
+  stem:'Which choice completes the text with the most logical transition?',
+  choices:['However,','Therefore,','For example,','Similarly,'], ans:0,
+  rule:'A contrast transition signals that the second idea opposes what came before.',
+  why:'Coincidental overlap and deliberate jamming are opposites, and the sentence marks the exception to the general case.',
+  trap:'An example transition would make jamming an instance of coincidence, which is what the sentence denies.' },
+
+{ id:'RW-EXP-TRA-021', sec:'RW', dom:'EXP', skill:'TRA', band:3, fmt:'MC',
+  concepts:['C-RELATION'], trapAns:1,
+  passage:'Ice cores trap air directly, so a sample from eight hundred thousand years ago holds the atmosphere of that year. Tree rings trap no air, but the width of each ring records the growing conditions of one year with the same annual resolution. ______ both archives are read one year at a time rather than as an average.',
+  stem:'Which choice completes the text with the most logical transition?',
+  choices:['In this respect,','By contrast,','Consequently,','Regardless,'], ans:0,
+  rule:'A comparison transition marks the specific respect in which two different cases align.',
+  why:'The passage has just noted a difference and then identifies the one property the two archives share.',
+  trap:'A contrast transition would set the two archives against each other, but this sentence is where they agree.' },
+
+/* ── RSY — rhetorical synthesis ──────────────────────────────────────── */
+
+{ id:'RW-EXP-RSY-013', sec:'RW', dom:'EXP', skill:'RSY', band:2, fmt:'MC',
+  concepts:['C-GOALFIRST'], trapAns:3,
+  passage:'While researching a topic, a student has taken the following notes: • Peregrine falcons had nearly vanished from eastern North America by 1960. • The pesticide DDT thinned their eggshells. • DDT was banned in the United States in 1972. • Falcons now nest on bridges and skyscrapers. • City ledges resemble cliff faces.',
+  stem:'The student wants to explain why the peregrine falcon population recovered. Which choice most effectively uses the relevant information from the notes to accomplish this goal?',
+  choices:[
+    'The pesticide that thinned falcon eggshells was banned in 1972, and the population recovered afterward.',
+    'Peregrine falcons now nest on city bridges and skyscrapers rather than on cliff faces.',
+    'City ledges offer nesting falcons the same high, sheer perch that a cliff face once provided.',
+    'Peregrine falcons had nearly vanished from eastern North America by the year 1960.'], ans:0,
+  rule:'A goal beginning "explain why" requires a cause, not a restatement of the outcome.',
+  why:'The ban removed what was destroying the eggs, which is the only causal chain the notes supply.',
+  trap:'The near-disappearance is the thing being explained rather than the explanation of it.' },
+
+{ id:'RW-EXP-RSY-014', sec:'RW', dom:'EXP', skill:'RSY', band:3, fmt:'MC',
+  concepts:['C-GOALVERB'], trapAns:3,
+  passage:'While researching a topic, a student has taken the following notes: • Ice cores hold air trapped in each year of snowfall. • Tree rings record the growing conditions of each year. • Ice cores reach back about 800,000 years. • Tree-ring records reach back about 13,000 years. • Both give annual resolution.',
+  stem:'The student wants to emphasize a difference between the two archives. Which choice most effectively uses the relevant information from the notes to accomplish this goal?',
+  choices:[
+    'Although both give annual resolution, ice cores reach back 800,000 years and tree rings only 13,000.',
+    'Ice cores hold air trapped in the snowfall of each year, reaching back some 800,000 years.',
+    'Tree rings record the growing conditions of each year in the width of that year\'s ring.',
+    'Both ice cores and tree rings can be read year by year, at a resolution of one calendar year.'], ans:0,
+  rule:'A goal of emphasizing a difference requires both subjects and the contrast set against each other.',
+  why:'Only one choice names both archives and states the span that separates them.',
+  trap:'Stating what the two archives share emphasizes a similarity, which is the opposite of the stated goal.' },
+
+{ id:'RW-EXP-RSY-015', sec:'RW', dom:'EXP', skill:'RSY', band:2, fmt:'MC',
+  concepts:['C-GOALFIRST'], trapAns:2,
+  passage:'While researching a topic, a student has taken the following notes: • Sponge cities absorb storm water into parks and wetlands. • Permeable pavement lets rainwater pass through. • Pilot districts flooded less than conventional neighbors. • The cheapest urban land is already built on. • Retrofitting an existing district is costly.',
+  stem:'The student wants to state a limitation of the sponge city approach. Which choice most effectively uses the relevant information from the notes to accomplish this goal?',
+  choices:[
+    'Because the cheapest urban land is already built on, retrofitting an existing district is costly.',
+    'Sponge cities absorb storm water into parks, wetlands, and areas of permeable pavement.',
+    'Pilot districts built on the approach flooded less than their conventional neighbors did in the same storms.',
+    'Permeable pavement allows rainwater to pass through rather than running off the surface.'], ans:0,
+  rule:'A goal of stating a limitation requires naming what constrains the approach.',
+  why:'Cost driven by land already built on is the only constraint the notes contain.',
+  trap:'The pilot result is evidence in the approach\'s favor rather than a limitation of it.' },
+
+{ id:'RW-EXP-RSY-016', sec:'RW', dom:'EXP', skill:'RSY', band:3, fmt:'MC',
+  concepts:['C-GOALVERB','C-GOALFIRST'], trapAns:3,
+  passage:'While researching a topic, a student has taken the following notes: • Ravens move caches after being watched by another raven. • Ravens also move caches after merely hearing sounds nearby. • Moving after being seen suggests modelling what a rival knows. • Responding to a sound requires no such modelling. • Both behaviors are well documented.',
+  stem:'The student wants to specify the evidence that complicates the mind-reading explanation. Which choice most effectively uses the relevant information from the notes to accomplish this goal?',
+  choices:[
+    'Ravens also move caches after merely hearing sounds, which requires no model of what a rival knows.',
+    'Ravens move their caches after another bird has watched them hide food in a particular place.',
+    'Both the response to being watched and the response to sound are well documented in ravens.',
+    'Moving a cache after being seen suggests that the bird models what a watching rival now knows.'], ans:0,
+  rule:'A goal of specifying evidence requires the observation that undercuts the explanation named.',
+  why:'The response to sound alone is what shows the behavior does not require modelling another mind.',
+  trap:'Restating the mind-reading interpretation gives the explanation being complicated, not the complication.' }
+
+);

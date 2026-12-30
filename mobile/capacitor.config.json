@@ -1,0 +1,19 @@
+{
+  "appId": "com.mosaixsolutions.ascent",
+  "appName": "Ascent",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "ios": { "contentInset": "always", "backgroundColor": "#0B1016" },
+  "android": { "backgroundColor": "#0B1016" },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "backgroundColor": "#0B1016",
+      "showSpinner": false
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon",
+      "iconColor": "#E8B33D"
+    }
+  }
+}

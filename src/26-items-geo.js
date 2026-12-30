@@ -1,0 +1,263 @@
+/* ==========================================================================
+   GEOMETRY AND TRIGONOMETRY — Framework Table 16, ≈15% of the Math section,
+   5–7 questions.
+   Skills: ARV area and volume · LAT lines, angles, and triangles
+           · RTT right triangles and trigonometry · CIR circles
+
+   Deliberately multiple-choice heavy: the bank had drifted to 32% grid-in
+   against a ≈25% target, and this batch pulls it back.
+   ========================================================================== */
+
+ITEMS.push(
+
+/* ── ARV — area and volume ───────────────────────────────────────────── */
+
+{ id:'M-GEO-ARV-001', sec:'M', dom:'GEO', skill:'ARV', band:1, fmt:'MC',
+  concepts:['C-PRISMVOLUME'],
+  trapAns:1,
+  stem:'A rectangular plot of land measures 18 meters by 24 meters. What is the area of the plot, in square meters?',
+  choices:['432','84','42','216'], ans:0, val:432,
+  verify:'18*24',
+  viz:{ kind:'grid', rows:['18 m'], cols:['24 m'], cells:[['432 m²']],
+        caption:'Area of a rectangle is length times width' },
+  why:'Area of a rectangle is length times width: $18 \\times 24 = 432$ square meters.',
+  trap:'Choosing 84 gives the perimeter, $2(18 + 24)$, rather than the area.' },
+
+{ id:'M-GEO-ARV-002', sec:'M', dom:'GEO', skill:'ARV', band:2, fmt:'MC',
+  concepts:['C-PRISMVOLUME'],
+  trapAns:0,
+  stem:'A cylindrical tank has a radius of 3 meters and a height of 10 meters. What is the volume of the tank, in cubic meters?',
+  choices:['30π','90π','60π','900π'], ans:1,
+  verify:'Math.PI*3**2*10', verifyKey:'90*Math.PI',
+  steps:[
+    { math:'V = πr²h', note:'Volume is the base area stacked through the height' },
+    { math:'V = π(3)²(10)', note:'Substitute r = 3 and h = 10' },
+    { math:'V = π(9)(10)', note:'Square the radius first', hi:'(9)' },
+    { math:'V = 90π', note:'Multiply what is left', hi:'90π' }
+  ],
+  why:'The base is a circle of area $\\pi r^2 = 9\\pi$. Stacking that through a height of 10 gives $90\\pi$ cubic meters.',
+  trap:'Choosing 30π means you multiplied πrh and never squared the radius.' },
+
+{ id:'M-GEO-ARV-003', sec:'M', dom:'GEO', skill:'ARV', band:3, fmt:'SPR',
+  concepts:['C-SCALEFACTOR'],
+  trapAns:'192',
+  stem:'A cube has a volume of 64 cubic centimeters. If each edge of the cube is tripled in length, what is the volume of the new cube, in cubic centimeters?',
+  ans:'1728',
+  verify:'64*3**3',
+  viz:{ kind:'grid', rows:['length','area','volume'], cols:['factor','result'],
+        cells:[['×3','edge 4 → 12'],['×9','face 16 → 144'],['×27','64 → 1728']],
+        caption:'Tripling every edge multiplies volume by $3^3 = 27$' },
+  why:'Volume scales by the cube of the scale factor. Tripling every edge multiplies the volume by $3^3 = 27$, and $64 \\times 27 = 1{,}728$.',
+  trap:'Answering 192 multiplies the volume by 3 instead of by 27. Volume lives in three dimensions, so the factor is applied three times.' },
+
+{ id:'M-GEO-ARV-004', sec:'M', dom:'GEO', skill:'ARV', band:1, fmt:'MC',
+  concepts:['C-PRISMVOLUME'],
+  trapAns:2,
+  stem:'A triangle has a base of 14 centimeters and a height of 9 centimeters. What is the area of the triangle, in square centimeters?',
+  choices:['63','46','126','23'], ans:0, val:63,
+  verify:'0.5*14*9',
+  viz:{ kind:'triangle', legs:[14,9], labels:{ a:'14', b:'9' },
+        caption:'A triangle is half of the rectangle that encloses it' },
+  why:'Area of a triangle is $\\frac{1}{2}bh = \\frac{1}{2}(14)(9) = 63$ square centimeters.',
+  trap:'Choosing 126 computes the full rectangle. A triangle is exactly half of it.' },
+
+{ id:'M-GEO-ARV-005', sec:'M', dom:'GEO', skill:'ARV', band:3, fmt:'MC',
+  concepts:['C-PRISMVOLUME'],
+  trapAns:1,
+  stem:'A rectangular prism has a square base with sides of length 5 units and a volume of 200 cubic units. What is the height of the prism, in units?',
+  choices:['8','40','4','10'], ans:0, val:8,
+  verify:'200/(5**2)',
+  steps:[
+    { math:'V = (base area)(height)', note:'The defining relationship for a prism' },
+    { math:'200 = (5²)(h)', note:'The base is a square of side 5', hi:'(5²)' },
+    { math:'200 = 25h', note:'Compute the base area first' },
+    { math:'h = 8', note:'Divide by the base area, not by the side', hi:'8' }
+  ],
+  why:'The base area is $5^2 = 25$. Since volume is base area times height, $h = 200 \\div 25 = 8$.',
+  trap:'Choosing 40 divides by the side length 5 rather than by the base area 25.' },
+
+/* ── LAT — lines, angles, and triangles ──────────────────────────────── */
+
+{ id:'M-GEO-LAT-001', sec:'M', dom:'GEO', skill:'LAT', band:1, fmt:'MC',
+  concepts:['C-ANGLESUM'],
+  trapAns:1,
+  stem:'In triangle ABC, the measure of angle A is 42° and the measure of angle B is 71°. What is the measure of angle C, in degrees?',
+  choices:['67','113','77','47'], ans:0, val:67,
+  verify:'180-42-71',
+  viz:{ kind:'triangle', mode:'angles', angles:['42°','71°','?'],
+        caption:'The three angles are forced to total 180°' },
+  why:'The interior angles of a triangle sum to 180°, so angle C measures $180 - 42 - 71 = 67$ degrees.',
+  trap:'Choosing 113 adds the two given angles instead of subtracting their sum from 180.' },
+
+{ id:'M-GEO-LAT-002', sec:'M', dom:'GEO', skill:'LAT', band:2, fmt:'MC',
+  concepts:['C-PARALLELCUT'],
+  trapAns:1,
+  stem:'Lines m and n are parallel and are crossed by a transversal. One of the interior angles formed measures 118°. What is the measure, in degrees, of the interior angle on the same side of the transversal?',
+  choices:['62','118','72','32'], ans:0, val:62,
+  verify:'180-118',
+  viz:{ kind:'clauses', mark:'+',
+        parts:[{ text:'118°', independent:true },
+               { text:'62°', independent:false }],
+        caption:'Only two angle values exist in the figure, and they sum to 180' },
+  why:'A transversal across parallel lines creates only two distinct angle values, and they are supplementary. So the same-side interior angle is $180 - 118 = 62$ degrees.',
+  trap:'Choosing 118 picks the angle equal to the given one rather than its supplement.' },
+
+{ id:'M-GEO-LAT-003', sec:'M', dom:'GEO', skill:'LAT', band:3, fmt:'MC',
+  concepts:['C-ANGLESUM'],
+  trapAns:1,
+  stem:'In triangle PQR, the exterior angle at vertex R measures 145° and the measure of angle P is 63°. What is the measure of angle Q, in degrees?',
+  choices:['82','35','117','27'], ans:0, val:82,
+  verify:'145-63',
+  steps:[
+    { math:'exterior at R = P + Q', note:'An exterior angle equals the two remote interior angles' },
+    { math:'145 = 63 + Q', note:'Substitute the given values', hi:'63' },
+    { math:'Q = 82', note:'Subtract', hi:'82' }
+  ],
+  why:'An exterior angle equals the sum of the two remote interior angles, so $145 = 63 + Q$ and Q measures 82 degrees.',
+  trap:'Choosing 35 computes $180 - 145$, which gives the interior angle at R, not angle Q.' },
+
+{ id:'M-GEO-LAT-004', sec:'M', dom:'GEO', skill:'LAT', band:2, fmt:'MC',
+  concepts:['C-SIMILAR'],
+  trapAns:1,
+  stem:'Triangle ABC is similar to triangle DEF, where AB corresponds to DE. If AB = 6, DE = 15, and BC = 8, what is the length of EF?',
+  choices:['20','3.2','17','12'], ans:0, val:20,
+  verify:'8*(15/6)',
+  viz:{ kind:'grid', rows:['triangle ABC','triangle DEF'], cols:['first side','second side'],
+        cells:[['6','8'],['15','20']],
+        caption:'One scale factor of 2.5 applies to every corresponding pair' },
+  why:'The scale factor is $15 \\div 6 = 2.5$. Applying it to BC gives $EF = 8 \\times 2.5 = 20$.',
+  trap:'Choosing 3.2 inverts the ratio, multiplying by $6 \\div 15$ instead. DEF is the larger triangle, so EF must exceed BC.' },
+
+{ id:'M-GEO-LAT-005', sec:'M', dom:'GEO', skill:'LAT', band:2, fmt:'MC',
+  concepts:['C-ANGLESUM'],
+  trapAns:1,
+  stem:'In isosceles triangle ABC, side AB is congruent to side AC and the measure of angle A is 36°. What is the measure of angle B, in degrees?',
+  choices:['72','36','144','54'], ans:0, val:72,
+  verify:'(180-36)/2',
+  viz:{ kind:'triangle', mode:'angles', angles:['36°','?','?'], vertexLabels:['B','C','A'],
+        caption:'The two base angles are equal, and all three total 180°' },
+  why:'The two congruent sides force the angles opposite them to be equal. The remaining $180 - 36 = 144$ degrees split evenly, giving 72 degrees each.',
+  trap:'Choosing 36 assumes all three angles are equal, which would make the triangle equilateral.' },
+
+/* ── RTT — right triangles and trigonometry ──────────────────────────── */
+
+{ id:'M-GEO-RTT-001', sec:'M', dom:'GEO', skill:'RTT', band:1, fmt:'MC',
+  concepts:['C-PYTHAG'],
+  trapAns:1,
+  stem:'A right triangle has legs of length 9 and 12. What is the length of the hypotenuse?',
+  choices:['15','21','225','13'], ans:0, val:15,
+  verify:'hyp(9,12)',
+  viz:{ kind:'triangle', legs:[9,12], labels:{ a:'9', b:'12', c:'?' },
+        caption:'$9^2 + 12^2 = 225$, and the hypotenuse is $\\sqrt{225}$' },
+  why:'By the Pythagorean theorem, $c^2 = 9^2 + 12^2 = 81 + 144 = 225$, so $c = 15$.',
+  trap:'Choosing 21 adds the legs. The theorem adds their squares, then takes a square root.' },
+
+{ id:'M-GEO-RTT-002', sec:'M', dom:'GEO', skill:'RTT', band:2, fmt:'MC',
+  concepts:['C-PYTHAG'],
+  trapAns:1,
+  stem:'A ladder 25 feet long leans against a vertical wall with its base 7 feet from the wall. How many feet up the wall does the top of the ladder reach?',
+  choices:['24','26','18','32'], ans:0, val:24,
+  verify:'leg(25,7)',
+  viz:{ kind:'triangle', legs:[7,24], labels:{ a:'7', b:'?', c:'25' },
+        caption:'The ladder is the hypotenuse, so the wall height is found by subtracting' },
+  why:'The ladder is the hypotenuse, so $h^2 = 25^2 - 7^2 = 625 - 49 = 576$ and $h = 24$ feet.',
+  trap:'Choosing 26 adds the squares instead of subtracting. The hypotenuse is already known, so this is a subtraction problem.' },
+
+{ id:'M-GEO-RTT-003', sec:'M', dom:'GEO', skill:'RTT', band:2, fmt:'MC',
+  concepts:['C-SOHCAHTOA','C-PYTHAG'],
+  trapAns:1,
+  stem:'In right triangle ABC, the right angle is at C, AB = 13, and BC = 5. What is the value of cos A?',
+  choices:['12/13','5/13','5/12','12/5'], ans:0,
+  verify:'leg(13,5)/13', verifyKey:'12/13',
+  viz:{ kind:'triangle', legs:[12,5], labels:{ a:'12', b:'5', c:'13', angle:'A' },
+        caption:'From angle A the adjacent leg is 12 and the hypotenuse is 13' },
+  why:'The third side is $\\sqrt{13^2 - 5^2} = 12$. Cosine is adjacent over hypotenuse, and from angle A the adjacent leg is AC = 12, so $\\cos A = \\frac{12}{13}$.',
+  trap:'Choosing $\\frac{5}{13}$ gives sin A. BC = 5 is opposite angle A, not adjacent to it.' },
+
+{ id:'M-GEO-RTT-004', sec:'M', dom:'GEO', skill:'RTT', band:3, fmt:'MC',
+  concepts:['C-SPECIALTRI','C-PYTHAG'],
+  trapAns:1,
+  stem:'In a 45-45-90 triangle, each leg measures 7 units. What is the length of the hypotenuse, in units?',
+  choices:['7√2','14','7√3','3.5√2'], ans:0,
+  verify:'hyp(7,7)', verifyKey:'7*Math.sqrt(2)',
+  viz:{ kind:'triangle', legs:[7,7], labels:{ a:'7', b:'7', c:'7√2', angle:'45°' },
+        caption:'Half a square: equal legs give a hypotenuse of $x\\sqrt{2}$' },
+  why:'With equal legs, $c^2 = 7^2 + 7^2 = 98$, so $c = 7\\sqrt{2}$. This is the fixed $x : x : x\\sqrt{2}$ ratio of a 45-45-90 triangle.',
+  trap:'Choosing 14 doubles the leg. Doubling is the 30-60-90 relationship between the short leg and the hypotenuse, not this one.' },
+
+{ id:'M-GEO-RTT-005', sec:'M', dom:'GEO', skill:'RTT', band:3, fmt:'SPR',
+  concepts:['C-SPECIALTRI'],
+  trapAns:'3',
+  stem:'In a 30-60-90 triangle, the leg opposite the 30° angle measures 6 units. What is the length of the hypotenuse, in units?',
+  ans:'12',
+  verify:'6/Math.sin(Math.PI/6)',
+  viz:{ kind:'triangle', legs:[10.392,6], labels:{ a:'6√3', b:'6', c:'12', angle:'30°' },
+        caption:'The side ratio is $x : x\\sqrt{3} : 2x$, so the hypotenuse is twice the short leg' },
+  why:'In a 30-60-90 triangle the sides are $x : x\\sqrt{3} : 2x$, and the short leg faces the 30° angle. With $x = 6$, the hypotenuse is 12.',
+  trap:'Answering 3 halves the short leg instead of doubling it. The hypotenuse is always the longest side.' },
+
+/* ── CIR — circles ───────────────────────────────────────────────────── */
+
+{ id:'M-GEO-CIR-001', sec:'M', dom:'GEO', skill:'CIR', band:1, fmt:'MC',
+  concepts:['C-CIRCLEPARTS'],
+  trapAns:2,
+  stem:'A circle has a radius of 7 units. What is the circumference of the circle, in units?',
+  choices:['14π','7π','49π','28π'], ans:0,
+  verify:'2*Math.PI*7', verifyKey:'14*Math.PI',
+  viz:{ kind:'circle', r:7, rLabel:'7',
+        caption:'Circumference is $2\\pi r$; area is $\\pi r^2$' },
+  why:'Circumference is $2\\pi r = 2\\pi(7) = 14\\pi$ units.',
+  trap:'Choosing 49π computes the area, $\\pi r^2$, rather than the distance around.' },
+
+{ id:'M-GEO-CIR-002', sec:'M', dom:'GEO', skill:'CIR', band:2, fmt:'MC',
+  concepts:['C-CIRCLEPARTS'],
+  trapAns:1,
+  stem:'A circle has a diameter of 10 units. What is the area of the circle, in square units?',
+  choices:['25π','100π','10π','20π'], ans:0,
+  verify:'Math.PI*(10/2)**2', verifyKey:'25*Math.PI',
+  steps:[
+    { math:'r = 10 ÷ 2 = 5', note:'The diameter is given, so halve it first', hi:'5' },
+    { math:'A = πr²', note:'Area formula' },
+    { math:'A = π(5)² = 25π', note:'Square the radius, not the diameter', hi:'25π' }
+  ],
+  why:'The radius is half the diameter, so $r = 5$ and $A = \\pi(5)^2 = 25\\pi$ square units.',
+  trap:'Choosing 100π squares the diameter. Every circle formula uses the radius.' },
+
+{ id:'M-GEO-CIR-003', sec:'M', dom:'GEO', skill:'CIR', band:3, fmt:'MC',
+  concepts:['C-CIRCLEPARTS'],
+  trapAns:1,
+  stem:'In a circle with a radius of 9 units, a central angle of 40° intercepts an arc. What is the length of that arc, in units?',
+  choices:['2π','4π','18π','20π'], ans:0,
+  verify:'(40/360)*2*Math.PI*9', verifyKey:'2*Math.PI',
+  viz:{ kind:'circle', r:9, sector:40, rLabel:'9',
+        caption:'40° claims $\\frac{40}{360} = \\frac{1}{9}$ of the whole circumference' },
+  why:'The full circumference is $18\\pi$. A 40° angle takes $\\frac{40}{360} = \\frac{1}{9}$ of it, giving $2\\pi$ units.',
+  trap:'Choosing 4π applies the fraction to the diameter-based value twice over. Take one ninth of the circumference exactly once.' },
+
+{ id:'M-GEO-CIR-004', sec:'M', dom:'GEO', skill:'CIR', band:3, fmt:'SPR',
+  concepts:['C-CIRCLEEQ','C-SQUARE'],
+  trapAns:'49',
+  stem:'The equation $x^{2} + y^{2} - 6x + 8y - 24 = 0$ defines a circle in the xy-plane. What is the radius of the circle?',
+  ans:'7',
+  verify:'Math.sqrt(24 + (6/2)**2 + (8/2)**2)',
+  steps:[
+    { math:'x² − 6x + y² + 8y = 24', note:'Move the constant to the right' },
+    { math:'(x − 3)² + (y + 4)² = 24 + 9 + 16', note:'Complete both squares, adding to both sides', hi:'+ 9 + 16' },
+    { math:'(x − 3)² + (y + 4)² = 49', note:'The right side is r², not r' },
+    { math:'r = 7', note:'Take the square root', hi:'7' }
+  ],
+  why:'Completing the square on x adds 9 and on y adds 16, so the right side becomes $24 + 9 + 16 = 49$. That is $r^2$, so the radius is 7.',
+  trap:'Answering 49 reports the squared value. The standard form puts $r^2$ on the right, so the last step is a square root.' },
+
+{ id:'M-GEO-CIR-005', sec:'M', dom:'GEO', skill:'CIR', band:2, fmt:'MC',
+  concepts:['C-CIRCLEPARTS'],
+  trapAns:1,
+  stem:'An inscribed angle in a circle intercepts an arc measuring 84°. What is the measure of the inscribed angle, in degrees?',
+  choices:['42','84','168','96'], ans:0, val:42,
+  verify:'84/2',
+  viz:{ kind:'circle', inscribed:42,
+        caption:'An angle with its vertex on the circle is half the arc it intercepts' },
+  why:'An inscribed angle measures half its intercepted arc, so the angle is $84 \\div 2 = 42$ degrees.',
+  trap:'Choosing 84 uses the arc measure directly. That would be correct only for a central angle, whose vertex is at the centre.' }
+
+);

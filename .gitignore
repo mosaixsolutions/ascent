@@ -1,0 +1,19 @@
+# Node
+node_modules/
+
+# Capacitor / iOS build artefacts. The ios/ and android/ project folders are
+# committed on purpose — they hold configuration that is edited by hand — but
+# their build output and installed pods are not.
+mobile/ios/App/Pods/
+mobile/ios/App/App/public/
+mobile/ios/App/Podfile.lock
+mobile/ios/App/build/
+mobile/android/app/build/
+mobile/android/build/
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/app/src/main/assets/public/
+mobile/www/
+
+# macOS
+.DS_Store
